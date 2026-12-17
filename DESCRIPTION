@@ -1,6 +1,6 @@
 Package: fakir
 Title: Generate Fake Datasets for Prototyping and Teaching
-Version: 1.0.0
+Version: 1.1.0
 Authors@R: 
     c(person(given = "Colin",
              family = "Fay",
@@ -29,12 +29,13 @@ Suggests: covr, ggplot2, knitr, pkgdown, rmarkdown, sf, testthat
 VignetteBuilder: knitr
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2023-04-12 19:30:30 UTC; colinfay
-Author: Colin Fay [aut, cre] (<https://orcid.org/0000-0001-7343-1846>),
-  Sebastien Rochette [aut] (<https://orcid.org/0000-0002-1565-9313>),
+Packaged: 2026-12-17 19:27:46 UTC; colinfay
+Author: Colin Fay [aut, cre] (ORCID: <https://orcid.org/0000-0001-7343-1846>),
+  Sebastien Rochette [aut] (ORCID:
+    <https://orcid.org/0000-0002-1565-9313>),
   ThinkR [cph]
 Maintainer: Colin Fay <contact@colinfay.me>
 Repository: CRAN
-Date/Publication: 2023-04-13 11:20:02 UTC
+Date/Publication: 2026-12-17 21:10:15 UTC
